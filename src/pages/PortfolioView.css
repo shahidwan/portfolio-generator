@@ -1,0 +1,46 @@
+.portfolio-view {
+  min-height: 100vh;
+  position: relative;
+}
+
+.back-to-list {
+  position: fixed;
+  top: 80px;
+  left: 20px;
+  background: rgba(102, 126, 234, 0.9);
+  color: white;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1rem;
+  z-index: 100;
+  transition: all 0.3s;
+}
+
+.back-to-list:hover {
+  background: rgba(102, 126, 234, 1);
+  transform: translateX(-5px);
+}
+
+.error-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 400px;
+  gap: 1rem;
+}
+
+.error-container h2 {
+  color: #333;
+}
+
+@media (max-width: 768px) {
+  .back-to-list {
+    top: 70px;
+    left: 10px;
+    padding: 0.5rem 1rem;
+    font-size: 0.9rem;
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "portfolios": [
+    {
+      "template": "template1",
+      "name": "Nora",
+      "title": "web app developer",
+      "tagline": "over the top",
+      "profileImage": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNubLmqdOK9pZWU-2IiD20cuSIdUUDi9-NvQ&s",
+      "bio": "nice",
+      "email": "oxaamgbpn6132@oxaam.com",
+      "phone": "7889374205",
+      "location": "fghn",
+      "linkedin": "https://ghj.com",
+      "github": "https://ghj.com",
+      "twitter": "https://ghj.com",
+      "skills": [
+        "mern"
+      ],
+      "services": [
+        {
+          "title": "web",
+          "description": "nice"
+        },
+        {
+          "title": "web",
+          "description": "nice"
+        },
+        {
+          "title": "web",
+          "description": "nice"
+        }
+      ],
+      "projects": [
+        {
+          "title": "webb",
+          "image": "https://ghj.com",
+          "description": "https://ghj.com"
+        },
+        {
+          "title": "web",
+          "image": "https://ghj.com",
+          "description": "https://ghj.com"
+        },
+        {
+          "title": "web",
+          "image": "https://ghj.com",
+          "description": "https://ghj.com"
+        }
+      ],
+      "testimonials": [
+        {
+          "name": "jane",
+          "role": "ceo",
+          "quote": "best"
+        }
+      ],
+      "blogTitle": "",
+      "blogSummary": "",
+      "contactMessage": "great",
+      "contactEmail": "abc@gmail.com",
+      "contactPhone": "123",
+      "id": 1
+    },
+    {
+      "template": "template2",
+      "name": "Rosa",
+      "title": "full stack developer",
+      "tagline": "web apps",
+      "profileImage": "https://plus.unsplash.com/premium_photo-1664474619075-644dd191935f?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8aW1hZ2V8ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&q=60&w=600",
+      "bio": "ghjk",
+      "email": "oxaamgbpn6132@oxaam.com",
+      "phone": "7889374205",
+      "location": "hjk",
+      "linkedin": "https://ghj.com",
+      "github": "https://ghj.com",
+      "twitter": "https://ghj.com",
+      "skills": [
+        "full stack"
+      ],
+      "services": [
+        {
+          "title": "hjk",
+          "description": "nm"
+        },
+        {
+          "title": "lhj",
+          "description": "fghjk"
+        },
+        {
+          "title": "fghj",
+          "description": "ghjk"
+        }
+      ],
+      "projects": [
+        {
+          "title": "ghjk",
+          "image": "https://abc.com",
+          "description": "ghjk"
+        },
+        {
+          "title": "ghjk",
+          "image": "https://abc.com",
+          "description": "bnm"
+        },
+        {
+          "title": "ghjk",
+          "image": "https://abc.com",
+          "description": "ghj"
+        }
+      ],
+      "testimonials": [
+        {
+          "name": "nm",
+          "role": "ceo",
+          "quote": "great"
+        }
+      ],
+      "blogTitle": "",
+      "blogSummary": "",
+      "contactMessage": "ghjk",
+      "contactEmail": "abc@gmail.com",
+      "contactPhone": "123",
+      "id": 3
+    }
+  ]
+}
